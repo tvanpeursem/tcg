@@ -29,6 +29,18 @@ Sabine's Masterpiece - Crazy Colorful,1
 Queen Amidala - Championing Her People,1
 ```
 
+Note on input.csv values:
+- Han Solo, 1
+- - this will match on any Han Solo card, including leaders. Probably not what you're looking for
+- Han Solo - Reluctant Hero, 1
+- - This will include regular, foil, hyperspace, etc.
+- Han Solo - Has His Moments (Hyperspace), 1
+- - this will limit the search to hyperspace
+- Han Solo - Has His Moments (Hyperspace) - Jump to Lightspeed, 1
+- - including 'Jump to Lightspeed' may confuse the program, since all cards from the set include that title
+
+It is recommended to copy directly from product listing, to avoid typos. 
+
 ## Output
 
 - `buyAll.html` — This page shows the most efficient cart to buy everything.
